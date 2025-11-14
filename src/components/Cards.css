@@ -1,0 +1,44 @@
+#container{
+    display: grid;
+    grid-template-rows: 1fr 8fr;
+    height: 43rem;
+    width: 62rem;
+    border: 1px solid black;
+    place-items: center;
+}
+
+#score-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cards-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    
+}
+
+#card{
+    height: 12rem;
+    width: 12rem;
+    border: 1px solid black;
+    margin: 1rem;
+    display: grid;
+    place-items: center;
+    grid-template-rows: 4fr 1fr;
+    transition: position 0.5s, bottom 0.5s, background-color 0.5s;
+}
+
+#card:hover{
+    cursor: pointer;
+    background-color: lightgray;
+    bottom: 0.7rem;
+    position: relative;
+}
+
+#card img{
+    height: 8rem;
+    width: 8rem;
+    padding: 0.2rem;
+}
