@@ -3,7 +3,6 @@
     grid-template-rows: 1fr 8fr;
     height: 43rem;
     width: 62rem;
-    border: 1px solid black;
     place-items: center;
 }
 
