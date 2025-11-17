@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import Cards from './components/cards.jsx' 
+import Cards from './components/Cards.jsx' 
 
 function App() {
 
